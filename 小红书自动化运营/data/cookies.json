@@ -1,0 +1,19 @@
+{
+  "cookies": [
+    {
+      "cookie": "abRequestId=1b4f09d0-bc37-5231-988f-822f277dc454; webBuild=6.1.2; a1=19d06558735uhw5h648dl6paa0ycr2odb8io0xowk50000146656; webId=69534f05f86f2e665d38b526b4943579; gid=yjf8K22jdYDiyjf8K22YWYClq27xE2xK4Yf13ETKU008vl28SFJlf8888y4KK2K8dijSJ28W; customer-sso-sid=68c517618964583869595650ocjlcamidou2gmzh; x-user-id-creator.xiaohongshu.com=6815c4d0000000000e012075; customerClientId=273643818318552; access-token-creator.xiaohongshu.com=customer.creator.AT-68c517618964583869612035mygvjvcklbepamfm; galaxy_creator_session_id=d76tKPW1MLTAUdzfu4TC3C3e5Vejg513iqB9; galaxy.creator.beaker.session.id=1773928428351058841654; xsecappid=xhs-pc-web; acw_tc=0a00d7a117741472644311748e4d0aba1246902d08cab58e91df747c6b84a3; loadts=1774147265802; websectiga=f3d8eaee8a8c63016320d94a1bd00562d516a5417bc43a032a80cbf70f07d5c0; sec_poison_id=6b3ef3a3-3a17-4aaf-a7c4-f533ea780420; web_session=040069b96187986b7023541f8a3b4b254c6aab; id_token=VjEAAJM5K1BzQUzZN/eWSE6VBFcGEJfXbkh6ZxFE7P/rkh3SPBofy28K1JzANhARHG4FYMPdVzeiyf0bchOl/nELp+5ik+DcQLVTqFaguAD24X7XmQy0NPvzzlUWl/8aMJbrRwIJ; unread={%22ub%22:%2269aa65270000000022032333%22%2C%22ue%22:%2269b7d970000000001d01e39b%22%2C%22uc%22:27}",
+      "status": "active",
+      "created_at": "2026-03-22 10:44:00",
+      "use_count": 3,
+      "last_use_time": 1774188196.3691316
+    },
+    {
+      "cookie": "abRequestId=1b4f09d0-bc37-5231-988f-822f277dc454; webBuild=6.1.2; a1=19d06558735uhw5h648dl6paa0ycr2odb8io0xowk50000146656; webId=69534f05f86f2e665d38b526b4943579; gid=yjf8K22jdYDiyjf8K22YWYClq27xE2xK4Yf13ETKU008vl28SFJlf8888y4KK2K8dijSJ28W; customer-sso-sid=68c517618964583869595650ocjlcamidou2gmzh; x-user-id-creator.xiaohongshu.com=6815c4d0000000000e012075; customerClientId=273643818318552; access-token-creator.xiaohongshu.com=customer.creator.AT-68c517618964583869612035mygvjvcklbepamfm; galaxy_creator_session_id=d76tKPW1MLTAUdzfu4TC3C3e5Vejg513iqB9; galaxy.creator.beaker.session.id=1773928428351058841654; xsecappid=xhs-pc-web; web_session=040069b96187986b7023541f8a3b4b254c6aab; id_token=VjEAAJM5K1BzQUzZN/eWSE6VBFcGEJfXbkh6ZxFE7P/rkh3SPBofy28K1JzANhARHG4FYMPdVzeiyf0bchOl/nELp+5ik+DcQLVTqFaguAD24X7XmQy0NPvzzlUWl/8aMJbrRwIJ; acw_tc=0a00d76617741873208475554e49f9a06f370c8f6effc8c4c17de9a0bb7c93; loadts=1774187322654; websectiga=16f444b9ff5e3d7e258b5f7674489196303a0b160e16647c6c2b4dcb609f4134; sec_poison_id=a6fd6cee-9d3b-4bdd-8411-c0c5834b8b12; unread={%22ub%22:%2269a55071000000002202028c%22%2C%22ue%22:%2269b3da1b000000001a027cf7%22%2C%22uc%22:24}",
+      "status": "active",
+      "use_count": 2,
+      "error_count": 0,
+      "last_use_time": 1774188183.5658135,
+      "add_time": 1774187370.9493246
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+2026-03-21 21:54:37 | WARNING  | utils.cookie_pool:load_cookies:31 - Cookie文件不存在,已创建新文件
+2026-03-21 21:54:37 | WARNING  | utils.proxy_pool:load_proxies:31 - 代理文件不存在,已创建新文件
+2026-03-21 21:55:31 | INFO     | __main__:init_database:66 - 正在初始化数据库...
+2026-03-21 21:55:35 | ERROR    | database.init_data:test_connection:80 - 数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2026-03-21 21:58:44 | INFO     | __main__:init_database:66 - 正在初始化数据库...
+2026-03-21 21:58:48 | ERROR    | database.init_data:test_connection:80 - 数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2026-03-21 22:32:44 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 0 个Cookie
+2026-03-21 22:32:44 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
+2026-03-21 22:32:58 | INFO     | __main__:init_database:66 - 正在初始化数据库...
+2026-03-21 22:33:02 | ERROR    | database.init_data:test_connection:80 - 数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2026-03-22 09:37:08 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 0 个Cookie
+2026-03-22 09:37:08 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
+2026-03-22 09:37:36 | INFO     | __main__:init_database:66 - 正在初始化数据库...
+2026-03-22 09:37:36 | INFO     | database.init_data:test_connection:73 - 数据库连接成功,MySQL版本: 8.0.40
+2026-03-22 09:37:36 | ERROR    | database.init_data:init_database:53 - 数据库初始化失败: (1050, "Table 'hot_notes' already exists")
+2026-03-22 10:53:35 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 10:53:48 | ERROR    | __main__:start_browser:52 - 浏览器启动失败: BrowserType.launch: Executable doesn't exist at C:\Users\10426\AppData\Local\ms-playwright\chromium_headless_shell-1208\chrome-headless-shell-win64\chrome-headless-shell.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-03-22 10:54:01 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 10:54:02 | ERROR    | __main__:start_browser:52 - 浏览器启动失败: BrowserType.launch: Executable doesn't exist at C:\Users\10426\AppData\Local\ms-playwright\chromium_headless_shell-1208\chrome-headless-shell-win64\chrome-headless-shell.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-03-22 11:20:51 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 11:20:53 | ERROR    | __main__:start_browser:52 - 浏览器启动失败: BrowserType.launch: Executable doesn't exist at C:\Users\10426\AppData\Local\ms-playwright\chromium_headless_shell-1208\chrome-headless-shell-win64\chrome-headless-shell.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-03-22 12:00:01 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 12:00:03 | ERROR    | __main__:start_browser:52 - 浏览器启动失败: BrowserType.launch: Executable doesn't exist at C:\Users\10426\AppData\Local\ms-playwright\chromium_headless_shell-1208\chrome-headless-shell-win64\chrome-headless-shell.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-03-22 12:01:50 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 12:04:46 | ERROR    | __main__:start_browser:42 - 浏览器启动失败: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-03-22 12:04:46 | INFO     | __main__:start_browser:45 - 尝试有头模式启动...
+2026-03-22 12:08:09 | ERROR    | __main__:start_browser:59 - 有头模式也失败: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-03-22 13:11:14 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 17:04:49 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 17:07:14 | ERROR    | __main__:start_browser:47 - 浏览器启动失败: Could not reach host. Are you offline?
+2026-03-22 17:07:14 | INFO     | __main__:start_browser:49 - 尝试有头模式启动...
+2026-03-22 17:32:33 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 17:32:33 | INFO     | __main__:set_cookie:32 - Cookie 已设置
+2026-03-22 17:32:33 | INFO     | __main__:search_notes:43 - 正在搜索: 面试技巧
+2026-03-22 17:32:34 | INFO     | __main__:search_notes:49 - 响应状态: 200
+2026-03-22 17:32:34 | WARNING  | __main__:search_notes:57 - 未从页面提取到数据，使用模拟数据
+2026-03-22 17:32:34 | INFO     | __main__:_get_mock_data:138 - 使用模拟数据: 5 条
+2026-03-22 21:46:07 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 1 个Cookie
+2026-03-22 21:46:07 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
+2026-03-22 21:47:47 | INFO     | xiaohongshu_crawler:__init__:40 - 小红书爬虫初始化完成
+2026-03-22 21:47:47 | INFO     | xiaohongshu_crawler:crawl_hot_notes:300 - 开始抓取爆款内容,关键词: 时间管理
+2026-03-22 21:47:47 | INFO     | xiaohongshu_crawler:crawl_hot_notes:312 - 抓取关键词: 时间管理
+2026-03-22 21:47:47 | INFO     | xiaohongshu_crawler:search_notes:119 - 搜索关键词: 时间管理, 页码: 1
+2026-03-22 21:47:50 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:51 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 0/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86&page=1&page_size=20&search_id=17741872673049305&sort=popularity_ranking
+2026-03-22 21:47:51 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:53 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:53 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 1/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86&page=1&page_size=20&search_id=17741872673049305&sort=popularity_ranking
+2026-03-22 21:47:53 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:55 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:55 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 2/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86&page=1&page_size=20&search_id=17741872673049305&sort=popularity_ranking
+2026-03-22 21:47:55 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:57 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:57 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 3/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86&page=1&page_size=20&search_id=17741872673049305&sort=popularity_ranking
+2026-03-22 21:47:57 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:47:57 | INFO     | xiaohongshu_crawler:crawl_hot_notes:344 - 共抓取到 0 条爆款内容
+2026-03-22 21:49:30 | INFO     | utils.cookie_pool:add_cookie:57 - 添加新Cookie,当前共 2 个
+2026-03-22 21:49:30 | INFO     | __main__:add_cookie:107 - 添加新Cookie,当前Cookie数量: 2
+2026-03-22 21:50:05 | INFO     | xiaohongshu_crawler:__init__:40 - 小红书爬虫初始化完成
+2026-03-22 21:50:05 | INFO     | xiaohongshu_crawler:crawl_hot_notes:300 - 开始抓取爆款内容,关键词: 转正述职
+2026-03-22 21:50:05 | INFO     | xiaohongshu_crawler:crawl_hot_notes:312 - 抓取关键词: 转正述职
+2026-03-22 21:50:05 | INFO     | xiaohongshu_crawler:search_notes:119 - 搜索关键词: 转正述职, 页码: 1
+2026-03-22 21:50:08 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:09 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 0/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%BD%AC%E6%AD%A3%E8%BF%B0%E8%81%8C&page=1&page_size=20&search_id=17741874056484958&sort=popularity_ranking
+2026-03-22 21:50:09 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:11 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:11 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 1/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%BD%AC%E6%AD%A3%E8%BF%B0%E8%81%8C&page=1&page_size=20&search_id=17741874056484958&sort=popularity_ranking
+2026-03-22 21:50:11 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:13 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:13 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 2/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%BD%AC%E6%AD%A3%E8%BF%B0%E8%81%8C&page=1&page_size=20&search_id=17741874056484958&sort=popularity_ranking
+2026-03-22 21:50:13 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:15 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:15 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 3/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%BD%AC%E6%AD%A3%E8%BF%B0%E8%81%8C&page=1&page_size=20&search_id=17741874056484958&sort=popularity_ranking
+2026-03-22 21:50:15 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 21:50:15 | INFO     | xiaohongshu_crawler:crawl_hot_notes:344 - 共抓取到 0 条爆款内容
+2026-03-22 21:56:01 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 2 个Cookie
+2026-03-22 21:56:01 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
+2026-03-22 21:56:31 | INFO     | xiaohongshu_simple_crawler:set_cookie:32 - Cookie 已设置
+2026-03-22 21:56:31 | INFO     | xiaohongshu_simple_crawler:search_notes:43 - 正在搜索: 办公软件
+2026-03-22 21:56:33 | INFO     | xiaohongshu_simple_crawler:search_notes:49 - 响应状态: 200
+2026-03-22 21:56:33 | WARNING  | xiaohongshu_simple_crawler:search_notes:57 - 未从页面提取到数据，使用模拟数据
+2026-03-22 21:56:33 | INFO     | xiaohongshu_simple_crawler:_get_mock_data:138 - 使用模拟数据: 5 条
+2026-03-22 21:56:43 | ERROR    | __main__:crawl_hot_notes:197 - 抓取失败: 'XiaohongshuSimpleCrawler' object has no attribute 'export_to_excel'
+2026-03-22 22:01:45 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 2 个Cookie
+2026-03-22 22:01:45 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
+2026-03-22 22:02:17 | INFO     | xiaohongshu_simple_crawler:set_cookie:32 - Cookie 已设置
+2026-03-22 22:02:17 | INFO     | xiaohongshu_simple_crawler:search_notes:43 - 正在搜索: PPT制作
+2026-03-22 22:02:18 | INFO     | xiaohongshu_simple_crawler:search_notes:49 - 响应状态: 200
+2026-03-22 22:02:18 | WARNING  | xiaohongshu_simple_crawler:search_notes:57 - 未从页面提取到数据，使用模拟数据
+2026-03-22 22:02:18 | INFO     | xiaohongshu_simple_crawler:_get_mock_data:138 - 使用模拟数据: 2 条
+2026-03-22 22:03:03 | INFO     | xiaohongshu_simple_crawler:set_cookie:32 - Cookie 已设置
+2026-03-22 22:03:03 | INFO     | xiaohongshu_simple_crawler:search_notes:43 - 正在搜索: 办公软件
+2026-03-22 22:03:04 | INFO     | xiaohongshu_simple_crawler:search_notes:49 - 响应状态: 200
+2026-03-22 22:03:04 | WARNING  | xiaohongshu_simple_crawler:search_notes:57 - 未从页面提取到数据，使用模拟数据
+2026-03-22 22:03:04 | INFO     | xiaohongshu_simple_crawler:_get_mock_data:138 - 使用模拟数据: 5 条
+2026-03-22 22:03:16 | INFO     | xiaohongshu_simple_crawler:set_cookie:32 - Cookie 已设置
+2026-03-22 22:03:16 | INFO     | xiaohongshu_simple_crawler:search_notes:43 - 正在搜索: 办公效率
+2026-03-22 22:03:18 | INFO     | xiaohongshu_simple_crawler:search_notes:49 - 响应状态: 200
+2026-03-22 22:03:18 | WARNING  | xiaohongshu_simple_crawler:search_notes:57 - 未从页面提取到数据，使用模拟数据
+2026-03-22 22:03:18 | INFO     | xiaohongshu_simple_crawler:_get_mock_data:138 - 使用模拟数据: 5 条
+2026-03-22 22:03:31 | INFO     | xiaohongshu_crawler:__init__:40 - 小红书爬虫初始化完成
+2026-03-22 22:03:31 | INFO     | xiaohongshu_crawler:crawl_hot_notes:300 - 开始抓取爆款内容,关键词: 默认
+2026-03-22 22:03:31 | INFO     | xiaohongshu_crawler:crawl_hot_notes:312 - 抓取关键词: 面试技巧
+2026-03-22 22:03:31 | INFO     | xiaohongshu_crawler:search_notes:119 - 搜索关键词: 面试技巧, 页码: 1
+2026-03-22 22:03:37 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:38 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 0/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E9%9D%A2%E8%AF%95%E6%8A%80%E5%B7%A7&page=1&page_size=20&search_id=17741882116764484&sort=popularity_ranking
+2026-03-22 22:03:38 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:40 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:40 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 1/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E9%9D%A2%E8%AF%95%E6%8A%80%E5%B7%A7&page=1&page_size=20&search_id=17741882116764484&sort=popularity_ranking
+2026-03-22 22:03:40 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:42 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:42 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 2/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E9%9D%A2%E8%AF%95%E6%8A%80%E5%B7%A7&page=1&page_size=20&search_id=17741882116764484&sort=popularity_ranking
+2026-03-22 22:03:42 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:44 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:44 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 3/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E9%9D%A2%E8%AF%95%E6%8A%80%E5%B7%A7&page=1&page_size=20&search_id=17741882116764484&sort=popularity_ranking
+2026-03-22 22:03:44 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:44 | INFO     | xiaohongshu_crawler:crawl_hot_notes:312 - 抓取关键词: 职场穿搭
+2026-03-22 22:03:44 | INFO     | xiaohongshu_crawler:search_notes:119 - 搜索关键词: 职场穿搭, 页码: 1
+2026-03-22 22:03:48 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:48 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 0/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%81%8C%E5%9C%BA%E7%A9%BF%E6%90%AD&page=1&page_size=20&search_id=17741882243106686&sort=popularity_ranking
+2026-03-22 22:03:48 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:50 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:50 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 1/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%81%8C%E5%9C%BA%E7%A9%BF%E6%90%AD&page=1&page_size=20&search_id=17741882243106686&sort=popularity_ranking
+2026-03-22 22:03:50 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:52 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:52 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 2/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%81%8C%E5%9C%BA%E7%A9%BF%E6%90%AD&page=1&page_size=20&search_id=17741882243106686&sort=popularity_ranking
+2026-03-22 22:03:52 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:54 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:55 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 3/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=%E8%81%8C%E5%9C%BA%E7%A9%BF%E6%90%AD&page=1&page_size=20&search_id=17741882243106686&sort=popularity_ranking
+2026-03-22 22:03:55 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:55 | INFO     | xiaohongshu_crawler:crawl_hot_notes:312 - 抓取关键词: PPT制作
+2026-03-22 22:03:55 | INFO     | xiaohongshu_crawler:search_notes:119 - 搜索关键词: PPT制作, 页码: 1
+2026-03-22 22:03:59 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:03:59 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 0/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=PPT%E5%88%B6%E4%BD%9C&page=1&page_size=20&search_id=17741882350084097&sort=popularity_ranking
+2026-03-22 22:03:59 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:01 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:01 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 1/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=PPT%E5%88%B6%E4%BD%9C&page=1&page_size=20&search_id=17741882350084097&sort=popularity_ranking
+2026-03-22 22:04:01 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:03 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:03 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 2/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=PPT%E5%88%B6%E4%BD%9C&page=1&page_size=20&search_id=17741882350084097&sort=popularity_ranking
+2026-03-22 22:04:03 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:05 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:05 | ERROR    | xiaohongshu_crawler:_make_request:92 - 请求失败(重试 3/3): 404 Client Error: Not Found for url: https://edith.xiaohongshu.com/api/sns/web/v3/search/notes?keyword=PPT%E5%88%B6%E4%BD%9C&page=1&page_size=20&search_id=17741882350084097&sort=popularity_ranking
+2026-03-22 22:04:05 | WARNING  | utils.proxy_pool:get_proxy:65 - 没有可用的代理
+2026-03-22 22:04:05 | INFO     | xiaohongshu_crawler:crawl_hot_notes:344 - 共抓取到 0 条爆款内容
+2026-03-22 22:04:30 | INFO     | auto_publisher:__init__:34 - 自动发布器初始化完成
+2026-03-22 22:11:45 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 2 个Cookie
+2026-03-22 22:11:45 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
+2026-03-22 22:12:35 | INFO     | utils.cookie_pool:load_cookies:27 - 加载了 2 个Cookie
+2026-03-22 22:12:35 | INFO     | utils.proxy_pool:load_proxies:27 - 加载了 0 个代理
